@@ -1,0 +1,495 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Cart Products",
+    "Cart Customers",
+    "Cart Orders",
+    "Cart Payments",
+    "Cart Return Requests"
+  ],
+  "departments": [
+    "Store Admin",
+    "Cashier",
+    "Sales Manager",
+    "Inventory Clerk"
+  ],
+  "records": [
+    {
+      "title": "Cart Catalog Product",
+      "description": "Product Code: CP-2026-0001 | Name: Aarav Sharma | Category: Cart Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Cart Discount Campaign",
+      "description": "Product Code: CP-2026-0002 | Name: Diya Patel | Category: Cart Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Cart Delivery Request",
+      "description": "Product Code: CP-2026-0003 | Name: Rohan Mehta | Category: Cart Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Cart POS Order",
+      "description": "Product Code: CP-2026-0004 | Name: Ananya Rao | Category: Cart Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Cart Catalog Product",
+      "description": "Product Code: CP-2026-0005 | Name: Kabir Singh | Category: Cart Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Cart Discount Campaign",
+      "description": "Product Code: CP-2026-0006 | Name: Isha Nair | Category: Cart Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Cart Delivery Request",
+      "description": "Product Code: CP-2026-0007 | Name: Arjun Verma | Category: Cart Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Cart POS Order",
+      "description": "Product Code: CP-2026-0008 | Name: Meera Iyer | Category: Cart Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Cart Catalog Product",
+      "description": "Product Code: CP-2026-0009 | Name: Vivaan Joshi | Category: Cart Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Cart Discount Campaign",
+      "description": "Product Code: CP-2026-0010 | Name: Sara Khan | Category: Cart Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Process Order",
+      "amount": 100,
+      "note": "Process Order for cart management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Handle Return",
+      "amount": 200,
+      "note": "Handle Return for cart management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Update Store Offer",
+      "amount": 300,
+      "note": "Update Store Offer for cart management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "CartProduct",
+      "plural": "Cart Products",
+      "route": "/cart-products",
+      "seed": [
+        {
+          "productCode": "CP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Cart Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "sku": "CP-2026-0001",
+          "price": 1250,
+          "stock": 14,
+          "title": "Cart Catalog Product"
+        },
+        {
+          "productCode": "CP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Cart Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "sku": "CP-2026-0002",
+          "price": 2500,
+          "stock": 21,
+          "title": "Cart Discount Campaign"
+        },
+        {
+          "productCode": "CP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Cart Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "sku": "CP-2026-0003",
+          "price": 3750,
+          "stock": 28,
+          "title": "Cart Delivery Request"
+        },
+        {
+          "productCode": "CP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Cart Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "sku": "CP-2026-0004",
+          "price": 5000,
+          "stock": 35,
+          "title": "Cart POS Order"
+        },
+        {
+          "productCode": "CP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Cart Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "sku": "CP-2026-0005",
+          "price": 6250,
+          "stock": 42,
+          "title": "Cart Catalog Product"
+        },
+        {
+          "productCode": "CP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Cart Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "sku": "CP-2026-0006",
+          "price": 7500,
+          "stock": 49,
+          "title": "Cart Discount Campaign"
+        },
+        {
+          "productCode": "CP-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Cart Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "sku": "CP-2026-0007",
+          "price": 8750,
+          "stock": 56,
+          "title": "Cart Delivery Request"
+        },
+        {
+          "productCode": "CP-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Cart Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "sku": "CP-2026-0008",
+          "price": 10000,
+          "stock": 63,
+          "title": "Cart POS Order"
+        },
+        {
+          "productCode": "CP-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Cart Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "sku": "CP-2026-0009",
+          "price": 11250,
+          "stock": 70,
+          "title": "Cart Catalog Product"
+        },
+        {
+          "productCode": "CP-2026-0010",
+          "name": "Sara Khan",
+          "category": "Cart Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "sku": "CP-2026-0010",
+          "price": 12500,
+          "stock": 77,
+          "title": "Cart Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "CartCustomer",
+      "plural": "Cart Customers",
+      "route": "/cart-customers",
+      "seed": [
+        {
+          "customerCode": "CC-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Cart Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "phone": "+91 9800000000",
+          "loyaltyPoints": "Northstar Operations Cart Customer 1",
+          "title": "Cart Catalog Product"
+        },
+        {
+          "customerCode": "CC-2026-0002",
+          "name": "Diya Patel",
+          "category": "Cart Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "phone": "+91 9800013791",
+          "loyaltyPoints": "Greenfield Services Cart Customer 2",
+          "title": "Cart Discount Campaign"
+        },
+        {
+          "customerCode": "CC-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Cart Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "phone": "+91 9800027582",
+          "loyaltyPoints": "BluePeak Solutions Cart Customer 3",
+          "title": "Cart Delivery Request"
+        },
+        {
+          "customerCode": "CC-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Cart Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "phone": "+91 9800041373",
+          "loyaltyPoints": "MetroCare Group Cart Customer 4",
+          "title": "Cart POS Order"
+        },
+        {
+          "customerCode": "CC-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Cart Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "phone": "+91 9800055164",
+          "loyaltyPoints": "Sunrise Associates Cart Customer 5",
+          "title": "Cart Catalog Product"
+        },
+        {
+          "customerCode": "CC-2026-0006",
+          "name": "Isha Nair",
+          "category": "Cart Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "phone": "+91 9800068955",
+          "loyaltyPoints": "Vertex Admin Office Cart Customer 6",
+          "title": "Cart Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "CartOrder",
+      "plural": "Cart Orders",
+      "route": "/cart-orders",
+      "seed": [
+        {
+          "orderCode": "CO-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Cart Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "orderNo": "CO-2026-0001",
+          "orderDate": "2026-05-01",
+          "orderValue": 1250,
+          "title": "Cart Catalog Product"
+        },
+        {
+          "orderCode": "CO-2026-0002",
+          "name": "Diya Patel",
+          "category": "Cart Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "orderNo": "CO-2026-0002",
+          "orderDate": "2026-05-02",
+          "orderValue": 2500,
+          "title": "Cart Discount Campaign"
+        },
+        {
+          "orderCode": "CO-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Cart Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "orderNo": "CO-2026-0003",
+          "orderDate": "2026-05-03",
+          "orderValue": 3750,
+          "title": "Cart Delivery Request"
+        },
+        {
+          "orderCode": "CO-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Cart Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "orderNo": "CO-2026-0004",
+          "orderDate": "2026-05-04",
+          "orderValue": 5000,
+          "title": "Cart POS Order"
+        },
+        {
+          "orderCode": "CO-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Cart Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "orderNo": "CO-2026-0005",
+          "orderDate": "2026-05-05",
+          "orderValue": 6250,
+          "title": "Cart Catalog Product"
+        },
+        {
+          "orderCode": "CO-2026-0006",
+          "name": "Isha Nair",
+          "category": "Cart Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "orderNo": "CO-2026-0006",
+          "orderDate": "2026-05-06",
+          "orderValue": 7500,
+          "title": "Cart Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "CartPayment",
+      "plural": "Cart Payments",
+      "route": "/cart-payments",
+      "seed": [
+        {
+          "paymentCode": "CP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Cart Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "paymentNo": "CP-2026-0001",
+          "paymentMethod": "Pending",
+          "paymentStatus": "Active",
+          "title": "Cart Catalog Product"
+        },
+        {
+          "paymentCode": "CP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Cart Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "paymentNo": "CP-2026-0002",
+          "paymentMethod": "Approved",
+          "paymentStatus": "Pending Review",
+          "title": "Cart Discount Campaign"
+        },
+        {
+          "paymentCode": "CP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Cart Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "paymentNo": "CP-2026-0003",
+          "paymentMethod": "Closed",
+          "paymentStatus": "Approved",
+          "title": "Cart Delivery Request"
+        },
+        {
+          "paymentCode": "CP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Cart Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "paymentNo": "CP-2026-0004",
+          "paymentMethod": "Active",
+          "paymentStatus": "In Progress",
+          "title": "Cart POS Order"
+        },
+        {
+          "paymentCode": "CP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Cart Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "paymentNo": "CP-2026-0005",
+          "paymentMethod": "Pending",
+          "paymentStatus": "Closed",
+          "title": "Cart Catalog Product"
+        },
+        {
+          "paymentCode": "CP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Cart Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "paymentNo": "CP-2026-0006",
+          "paymentMethod": "Approved",
+          "paymentStatus": "Escalated",
+          "title": "Cart Discount Campaign"
+        }
+      ]
+    },
+    {
+      "name": "CartReturnRequest",
+      "plural": "Cart Return Requests",
+      "route": "/cart-return-requests",
+      "seed": [
+        {
+          "returnRequestCode": "CRR-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Cart Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "returnNo": "CRR-2026-0001",
+          "reason": "Northstar Operations Cart Return Request 1",
+          "refundAmount": 1250,
+          "title": "Cart Catalog Product"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0002",
+          "name": "Diya Patel",
+          "category": "Cart Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "returnNo": "CRR-2026-0002",
+          "reason": "Greenfield Services Cart Return Request 2",
+          "refundAmount": 2500,
+          "title": "Cart Discount Campaign"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Cart Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "returnNo": "CRR-2026-0003",
+          "reason": "BluePeak Solutions Cart Return Request 3",
+          "refundAmount": 3750,
+          "title": "Cart Delivery Request"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Cart Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "returnNo": "CRR-2026-0004",
+          "reason": "MetroCare Group Cart Return Request 4",
+          "refundAmount": 5000,
+          "title": "Cart POS Order"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Cart Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "returnNo": "CRR-2026-0005",
+          "reason": "Sunrise Associates Cart Return Request 5",
+          "refundAmount": 6250,
+          "title": "Cart Catalog Product"
+        },
+        {
+          "returnRequestCode": "CRR-2026-0006",
+          "name": "Isha Nair",
+          "category": "Cart Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "returnNo": "CRR-2026-0006",
+          "reason": "Vertex Admin Office Cart Return Request 6",
+          "refundAmount": 7500,
+          "title": "Cart Discount Campaign"
+        }
+      ]
+    }
+  ]
+}
